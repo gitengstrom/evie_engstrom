@@ -1,141 +1,89 @@
 {
   "personalInfo": {
     "name": "Eve Engstrom",
-    "title": "Technical Writer & Editor",
+    "title": "Administrative Professional & Writer",
     "location": "Bremerton, WA",
     "email": "eve.engstrom@icloud.com",
-    "phone": "360.602.5882",
     "profileImage": "/profile.jpg",
-    "mission": "I graduated in August 2025, and I am looking for a job to kick off my professional career as a technical and creative writer and editor. I have a strong faith background, and I strive to apply my integrity and work ethic to every job that comes my way.  I am eager to contribute my skills to your team. ",
+    "mission": "I'm a detail-oriented administrative professional and writer based in Bremerton, WA. As Krakens Academy Admin Lead at Bremerton Sports Center, I serve as the primary point of contact for 300+ academy families: triaging communications, keeping records accurate, processing invoices, and writing the standard operating procedures used across the company. I hold a B.A. in English from Northwest University and bring strong writing, editing, and Chicago Manual of Style skills to every role. I have a strong faith background, and I strive to apply integrity and a solid work ethic to every job that comes my way.",
     "socials": {
       "linkedin": "https://www.linkedin.com/in/eve-engstrom",
-      "instagram personal": "https://www.instagram.com/3_.evie._3/",
       "instagram music": "https://www.instagram.com/evie_music04/"
     }
   },
   "education": [
     {
       "school": "Northwest University",
+      "location": "Kirkland, WA",
       "degree": "Bachelor of Arts in English",
-      "year": "May 2025",
-      "details": "BA in English."
+      "year": "Aug 2023 - May 2025",
+      "details": "English coursework in writing, editing, and literature, with proficiency in the Chicago Manual of Style."
     },
     {
       "school": "Olympic College",
-      "degree": "Associates of Arts",
-      "year": "2023",
-      "details": "A.A. Degree obtained."
-    },
-    {
-      "school": "Central Kitsap High School",
-      "degree": "High School Diploma",
-      "year": "2023",
-      "details": "GPA of 3.75 with honors."
+      "location": "Bremerton, WA",
+      "degree": "Associate of Arts",
+      "year": "Sep 2021 - Jun 2023",
+      "details": "Associate of Arts degree completed before transferring to Northwest University."
     }
   ],
   "experience": [
     {
-      "role": "Krakens Academy Host",
+      "role": "Krakens Academy Admin Lead",
       "company": "Bremerton Sports Center",
       "location": "Bremerton, WA",
       "period": "September 2025 - Present",
       "iconName": "Trophy",
       "description": [
-        "Customer support, customer success, and customer account management.",
-        "Creating customer facing marketing material and direct to customer marketing correspondence.",
-        "Outbound lead generation.",
-        "Customer account database management.",
-        "Staffing coordination.",
-        "Outbound marketing content creation.",
-        "Community based marketing material.",
-        "Graphic design and community focused marketing material generation and distribution."
+        "Support the general manager with calendar management, meeting organization, and company-wide communications.",
+        "Serve as the primary triage point for calls, emails, and correspondence from 300+ academy families, resolving routine matters and routing the rest to coaches and management.",
+        "Keep accurate and detailed meeting notes in leadership meetings and 1:1s, and track follow-up items.",
+        "Write, review, and implement standard operating procedures for academy and league operations, maintained in a shared Google Drive library used company-wide.",
+        "Process invoices, customer refunds, employee reimbursements, and payment reconciliation.",
+        "Maintain confidential family account and payment records with accuracy and discretion.",
+        "Track enrollment and revenue KPIs, producing reports for management.",
+        "Coordinated a youth soccer summer camp for 20+ participants, including registration, scheduling, and day-of logistics."
       ]
     },
     {
-      "role": "Marketing Writer Intern",
+      "role": "Server / Busser / Host",
+      "company": "Plate and Pint",
+      "location": "Bainbridge Island, WA",
+      "period": "October 2026 - Present",
+      "iconName": "Utensils",
+      "description": [
+        "Rotate between serving, bussing, and hosting as needs shift, stepping in wherever the floor needs coverage.",
+        "Greet and seat guests, manage the waitlist and reservations, and keep table turnover moving during peak hours.",
+        "Take food and drink orders, answer menu questions, and communicate special requests and allergies to the kitchen.",
+        "Run food, refill drinks, and check in on tables to keep service attentive and timely.",
+        "Clear, clean, and reset tables, and complete opening, closing, and side work duties.",
+        "Process payments and close out checks accurately using the restaurant's POS system."
+      ]
+    },
+    {
+      "role": "Marketing Intern",
       "company": "Children of the Nations",
       "location": "Silverdale, WA",
       "period": "May 2025 - August 2025",
       "iconName": "PenTool",
       "description": [
-        "Writing creative social media post captions and blog stories for boosting donations and sponsorships.",
-        "Researching post topics, such as events, in-country issues, and child stories to find good information for blog stories.",
-        "Developing interview questions and crafting impactful narratives from first-hand accounts in partner countries.",
-        "Communicating between local and international staff to get accurate and compelling information for social media and blog posts."
-      ]
-    },
-    {
-      "role": "Personal Chef and Housekeeper",
-      "company": "Private Family",
-      "location": "Kirkland, WA",
-      "period": "September 2024 - April 2025",
-      "iconName": "Coffee",
-      "description": [
-        "Time management with several different related and unrelated tasks.",
-        "Getting all daily tasks done in a timely manner.",
-        "Paying attention to small details in order to complete tasks effectively and efficiently."
-      ]
-    },
-    {
-      "role": "Day Camp Counselor",
-      "company": "Hasselwood Family YMCA",
-      "location": "Silverdale, WA",
-      "period": "June 2024 - August 2024",
-      "iconName": "Heart",
-      "description": [
-        "Group lead, managing five to ten kids between the ages of 4 and 7 for 8 hours a day, five days a week.",
-        "Managed organization of children, their needs, including food, bathroom runs, entertainment, and emotional care.",
-        "Kept track of children, making sure they stayed safe and well cared for, and had fun.",
-        "Monitored behavior with other children, making sure there was no peer to peer abuse."
-      ]
-    },
-    {
-      "role": "Lifeguard and Swim Instructor",
-      "company": "Olympic Aquatic Center",
-      "location": "Bremerton, WA",
-      "period": "June 2021 - August 2023",
-      "iconName": "Waves",
-      "description": [
-        "Managed pool equipment and communicated with patrons.",
-        "Helped with events and engaged regularly with multiple co-workers and patrons.",
-        "Tested pool chemicals daily, general cleaning and detail work.",
-        "Created and executed swim lesson plans, assessing student progress, and keeping records of student progress."
-      ]
-    },
-    {
-      "role": "Warehouse Assistant",
-      "company": "Purpose Boutique Warehouse",
-      "location": "Silverdale, WA",
-      "period": "Summer 2021 - Summer 2022",
-      "iconName": "Warehouse",
-      "description": [
-        "Unpackaging and organizing incoming clothing shipments, inventory recording.",
-        "Hanging, tagging, and sorting outgoing clothing shipments.",
-        "Assisting warehouse Manager with sorting, specifically for different Boutique location shipments."
-      ]
-    },
-    {
-      "role": "Freelance Babysitter",
-      "company": "Kitsap County",
-      "location": "Various",
-      "period": "January 2016 - December 2023",
-      "iconName": "Heart",
-      "description": [
-        "Experienced with various age ranges (newborn - teens).",
-        "Managed 1 to 5 children on any given engagement.",
-        "Responsibilities included general childcare, playtime, meals, kitchen cleaning, laundry folding, bedtime, and transportation."
+        "Created copy for social media and blog content.",
+        "Applied brand guidelines to all published content and internal communications."
       ]
     }
   ],
   "skills": [
-    "Technical Writing & Editing",
-    "Detail Oriented & Organized",
-    "Problem Solving",
-    "Time Management",
-    "Google & Microsoft Suites",
-    "Social Media (Instagram, YouTube, Facebook, LinkedIn)",
-    "Music Production & Performance",
-    "Communication (Written & Verbal)"
+    "Process Documentation",
+    "Report Preparation",
+    "Data Coordination",
+    "Interpersonal Communication",
+    "Professional Writing",
+    "Copyediting",
+    "Chicago Manual of Style (CMOS)",
+    "Attention to Detail",
+    "Customer Service",
+    "Multitasking in Fast-Paced Environments",
+    "Teamwork"
   ],
   "writingSamples": [
     {
@@ -144,39 +92,57 @@
       "category": "Impact narrative",
       "description": "A young girl named Juana in the Dominican Republic shares how receiving a required school uniform through Children of the Nations helped her stay in school, feel cared for, and keep pursuing her dream of becoming a nurse.",
       "link": "https://www.cotni.org/messages/how-a-school-uniform-can-change-a-life",
-      "tags": ["Storytelling", "Fundraising", "Marketing", "Non-Profit"]
+      "tags": [
+        "Storytelling",
+        "Fundraising",
+        "Marketing",
+        "Non-Profit"
+      ]
     },
     {
       "title": "Thallah’s Journey from Loss to Leadership",
       "date": "July 2025",
       "category": "Impact story",
-      "description": "One-sentence description: This piece is a donor-facing impact narrative that traces Thallah’s path from losing his mother in 2003 to being taken in by Children of the Nations–Sierra Leone, earning First Class Honors in banking and finance, and returning to volunteer—positioning his success as the fruit of sponsor generosity.",
-      "link": "https://www.cotni.org/messages/thallah-s-journey-from-loss-to-leadership?theme=?theme",
-      "tags": ["Storytelling", "Fundraising", "Marketing", "Non-Profit"]
+      "description": "This piece is a donor-facing impact narrative that traces Thallah’s path from losing his mother in 2003 to being taken in by Children of the Nations–Sierra Leone, earning First Class Honors in banking and finance, and returning to volunteer—positioning his success as the fruit of sponsor generosity.",
+      "link": "https://www.cotni.org/messages/thallah-s-journey-from-loss-to-leadership",
+      "tags": [
+        "Storytelling",
+        "Fundraising",
+        "Marketing",
+        "Non-Profit"
+      ]
     },
     {
       "title": "Not Sure What to Write in Your Letter? Here Are Five Bible Verses to Encourage and Uplift Your Sponsored Child",
       "date": "August 2025",
       "category": "Content marketing",
-      "description": "One-sentence description: This article is a sponsor-friendly “how to write your child” guide that encourages simple, uplifting letters and offers five Bible verses (with brief explanations) sponsors can include to spiritually encourage their sponsored child or student.",
+      "description": "This article is a sponsor-friendly “how to write your child” guide that encourages simple, uplifting letters and offers five Bible verses (with brief explanations) sponsors can include to spiritually encourage their sponsored child or student.",
       "link": "https://www.cotni.org/messages/not-sure-what-to-write-in-your-letter-here-are-five-bible-verses-to-encourage-and-uplift-your-sponsored-child",
-      "tags": ["Instructional", "Faith-based encouragement", "Non-Profit", "Donor-engagement", "How-to"]
+      "tags": [
+        "Instructional",
+        "Faith-based encouragement",
+        "Non-Profit",
+        "Donor-engagement",
+        "How-to"
+      ]
     }
   ],
-  "writingTemplate": {
-    "title": "Placeholder Title",
-    "date": "Month Year",
-    "category": "Category Name",
-    "description": "Short description of the work.",
-    "link": "#",
-    "tags": ["Tag1", "Tag2"]
-  },
+  "software": [
+    "Microsoft Outlook",
+    "Teams",
+    "Excel",
+    "PowerPoint",
+    "Word",
+    "Google Workspace",
+    "DaySmart Recreation",
+    "Canva"
+  ],
   "creativeProjects": [
     {
       "title": "Original Music",
-      "description": "Wrote, performed, and co-produced own songs. Released to Apple Music, Spotify, Amazon Music, and YouTube.",
+      "description": "Wrote, performed, and co-produced my own songs, released on Apple Music, Spotify, Amazon Music, and YouTube.",
       "iconName": "Music",
-      "link": "#"
+      "link": "https://music.apple.com/us/album/sunshine-boy/1720588793?i=1720588794"
     }
   ]
 }

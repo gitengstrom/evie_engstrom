@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { personalInfo, education, experience, skills, creativeProjects, writingSamples } from './content';
-import { Mail, Phone, MapPin, Download, ExternalLink, ChevronDown, Menu, X, Calendar, Tag, Linkedin, Instagram } from 'lucide-react';
+import { personalInfo, education, experience, skills, software, creativeProjects, writingSamples } from './content';
+import { Mail, MapPin, Download, ExternalLink, ChevronDown, Menu, X, Calendar, Tag, Linkedin, Instagram } from 'lucide-react';
 
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -34,11 +34,21 @@ function App() {
                 {item}
               </button>
             ))}
+            <a
+              href="/Eve_Engstrom_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1.5 text-salmon font-bold hover:text-mauve transition-colors"
+            >
+              <Download size={14} /> Resume
+            </a>
           </div>
 
           {/* Mobile Menu Button */}
           <button 
             className="md:hidden text-teal"
+            aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={isMenuOpen}
             onClick={() => setIsMenuOpen(!isMenuOpen)}
           >
             {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
@@ -57,6 +67,14 @@ function App() {
                 {item}
               </button>
             ))}
+            <a
+              href="/Eve_Engstrom_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 text-salmon font-bold py-2 hover:text-mauve"
+            >
+              <Download size={16} /> Resume
+            </a>
           </div>
         )}
       </nav>
@@ -77,7 +95,7 @@ function App() {
 
         <div className="max-w-4xl mx-auto text-center relative">
           <div className="inline-block mb-6 px-4 py-1.5 rounded-full bg-ash/20 text-teal text-xs font-bold tracking-[0.2em] uppercase">
-            Now Accepting New Projects
+            Open to Administrative Roles
           </div>
           <h1 className="text-6xl md:text-8xl font-display font-black text-teal tracking-tight mb-6">
             {personalInfo.name}
@@ -96,6 +114,7 @@ function App() {
             <a 
               href="/Eve_Engstrom_Resume.pdf" 
               target="_blank"
+              rel="noopener noreferrer"
               className="px-10 py-4 bg-transparent text-teal border-2 border-teal rounded-full font-bold hover:bg-teal hover:text-linen transition-all flex items-center justify-center gap-2 group"
             >
               <Download size={18} className="group-hover:translate-y-0.5 transition-transform" />
@@ -103,7 +122,7 @@ function App() {
             </a>
           </div>
           
-          <div className="flex justify-center text-ash animate-bounce mt-12">
+          <div className="flex justify-center text-ash animate-bounce mt-12" aria-hidden="true">
             <ChevronDown size={40} />
           </div>
         </div>
@@ -117,6 +136,9 @@ function App() {
               {personalInfo.profileImage ? (
                 <img 
                   src={personalInfo.profileImage} 
+                  loading="lazy"
+                  width={666}
+                  height={1000}
                   alt={personalInfo.name} 
                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" 
                 />
@@ -186,7 +208,7 @@ function App() {
           <div className="text-center mb-16">
             <h2 className="text-4xl font-display font-bold text-teal mb-4">Writing Samples</h2>
             <p className="text-mauve font-medium max-w-2xl mx-auto italic">
-              A collection of my recent work in technical writing, marketing, and editorial content. Updated quarterly.
+              Published pieces from my marketing internship with Children of the Nations, written for donors and sponsors.
             </p>
           </div>
           
@@ -242,8 +264,8 @@ function App() {
           <div className="mt-16 text-center">
             <div className="inline-block p-6 bg-teal text-linen rounded-3xl max-w-lg">
               <p className="text-sm font-medium leading-relaxed">
-                Need to see more specific examples? I have a comprehensive portfolio of technical documentation, 
-                grant proposals, and editorial guides available for review during the interview process.
+                Want to see more? Additional writing samples, including standard operating procedures
+                and process documentation, are available upon request.
               </p>
             </div>
           </div>
@@ -254,13 +276,14 @@ function App() {
       <section id="education" className="py-24 bg-ash/10">
         <div className="max-w-4xl mx-auto px-6">
           <h2 className="text-4xl font-display font-bold text-teal mb-16 border-b-2 border-mauve/20 pb-4 inline-block">Education</h2>
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 gap-8">
             {education.map((edu, index) => (
               <div key={index} className="bg-linen p-8 rounded-2xl border border-ash/30 hover:transform hover:-translate-y-2 transition-all shadow-sm">
                 <div className="text-5xl font-display font-black text-ash/20 mb-6">0{index + 1}</div>
                 <h3 className="text-xl font-display font-bold text-teal mb-2">{edu.school}</h3>
                 <p className="text-salmon font-bold text-sm uppercase tracking-wider mb-3">{edu.degree}</p>
-                <p className="text-xs font-black text-mauve mb-4">{edu.year}</p>
+                <p className="text-xs font-black text-mauve mb-1">{edu.year}</p>
+                <p className="text-xs font-bold text-teal/60 mb-4 flex items-center gap-1"><MapPin size={12} /> {edu.location}</p>
                 <p className="text-sm text-teal/70 font-medium leading-relaxed">{edu.details}</p>
               </div>
             ))}
@@ -284,8 +307,10 @@ function App() {
                   </span>
                 ))}
               </div>
+              <h3 className="text-sm font-bold tracking-[0.2em] uppercase text-ash mt-12 mb-4">Software</h3>
+              <p className="text-linen/90 font-medium leading-relaxed">{software.join(' · ')}</p>
             </div>
-            
+
             <div>
               <h2 className="text-4xl font-display font-bold mb-12 flex items-center gap-4">
                 Creative Pursuit
@@ -301,7 +326,7 @@ function App() {
                       <h3 className="text-2xl font-display font-bold mb-3">{project.title}</h3>
                       <p className="text-ash leading-relaxed mb-6 font-medium">{project.description}</p>
                       {project.link !== '#' && (
-                        <a href={project.link} className="inline-flex items-center gap-2 text-salmon hover:text-salmon/80 font-bold text-sm tracking-widest uppercase">
+                        <a href={project.link} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-salmon hover:text-salmon/80 font-bold text-sm tracking-widest uppercase">
                           Listen Now <ExternalLink size={16} />
                         </a>
                       )}
@@ -319,25 +344,17 @@ function App() {
         <div className="max-w-3xl mx-auto px-6 text-center">
           <h2 className="text-5xl font-display font-bold text-teal mb-8">Let's Create Something Together</h2>
           <p className="text-xl text-mauve mb-16 font-medium">
-            I'm currently seeking opportunities in technical writing and editing where I can make a meaningful impact.
+            I'm currently seeking administrative and writing roles where my organization, communication, and editing skills can make a meaningful impact.
           </p>
           
-          <div className="grid md:grid-cols-2 gap-8 mb-16">
+          <div className="max-w-md mx-auto mb-16">
             <a href={`mailto:${personalInfo.email}`} className="flex flex-col items-center gap-4 p-8 bg-ash/5 rounded-3xl border border-ash/20 hover:border-salmon transition-all group">
               <div className="p-4 bg-linen rounded-2xl text-teal group-hover:text-salmon shadow-sm transition-colors">
                 <Mail size={32} />
               </div>
-              <span className="text-teal font-bold text-lg">{personalInfo.email}</span>
+              <span className="text-teal font-bold text-lg break-all">{personalInfo.email}</span>
               <span className="text-xs font-black text-mauve uppercase tracking-widest">Email Me</span>
             </a>
-            
-            <div className="flex flex-col items-center gap-4 p-8 bg-ash/5 rounded-3xl border border-ash/20 hover:border-salmon transition-all group">
-              <div className="p-4 bg-linen rounded-2xl text-teal group-hover:text-salmon shadow-sm transition-colors">
-                <Phone size={32} />
-              </div>
-              <span className="text-teal font-bold text-lg">{personalInfo.phone}</span>
-              <span className="text-xs font-black text-mauve uppercase tracking-widest">Call Me</span>
-            </div>
           </div>
           
           <div className="flex items-center justify-center gap-2 text-mauve font-bold tracking-widest uppercase text-xs mb-8">
@@ -352,20 +369,9 @@ function App() {
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="p-3 bg-ash/5 rounded-2xl text-teal hover:text-salmon hover:bg-ash/10 transition-all shadow-sm"
-                title="LinkedIn"
+                title="LinkedIn" aria-label="LinkedIn"
               >
                 <Linkedin size={24} />
-              </a>
-            )}
-            {personalInfo.socials['instagram personal'] && (
-              <a 
-                href={personalInfo.socials['instagram personal']} 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="p-3 bg-ash/5 rounded-2xl text-teal hover:text-salmon hover:bg-ash/10 transition-all shadow-sm"
-                title="Instagram (Personal)"
-              >
-                <Instagram size={24} />
               </a>
             )}
             {personalInfo.socials['instagram music'] && (
@@ -374,7 +380,7 @@ function App() {
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="p-3 bg-ash/5 rounded-2xl text-teal hover:text-salmon hover:bg-ash/10 transition-all shadow-sm"
-                title="Instagram (Music)"
+                title="Instagram (Music)" aria-label="Instagram (Music)"
               >
                 <div className="relative">
                   <Instagram size={24} />
